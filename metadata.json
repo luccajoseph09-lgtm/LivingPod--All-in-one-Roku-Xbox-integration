@@ -1,0 +1,6 @@
+{
+  "name": "LivingPod",
+  "description": "Tabletop smart display hub for controlling your Roku TV and Xbox console over local Wi-Fi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

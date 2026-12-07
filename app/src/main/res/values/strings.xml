@@ -1,0 +1,209 @@
+<resources>
+    <string name="app_name">LivingPod</string>
+
+    <!-- Navigation -->
+    <string name="nav_hub">Hub</string>
+    <string name="nav_roku">Roku</string>
+    <string name="nav_xbox">Xbox</string>
+    <string name="nav_widgets">Widgets</string>
+    <string name="nav_devices">Devices</string>
+
+    <!-- Hub Dashboard -->
+    <string name="hub_ambient_mode">Ambient Clock</string>
+    <string name="hub_keep_awake">Dock Awake</string>
+    <string name="hub_voice_command">Voice Command</string>
+    <string name="hub_voice_listening">Listening… try "Play Xbox" or "Volume up"</string>
+    <string name="hub_scenes_title">Living Room Scenes</string>
+    <string name="scene_play_xbox">Play Xbox</string>
+    <string name="scene_play_xbox_sub">Wake console &amp; switch HDMI</string>
+    <string name="scene_movie_night">TV Home</string>
+    <string name="scene_movie_night_sub">Wake TV &amp; open Roku</string>
+    <string name="scene_all_off">All Off</string>
+    <string name="scene_all_off_sub">Standby TV &amp; CEC devices</string>
+    <string name="hub_now_playing">Now Active</string>
+    <string name="hub_no_device_connected">Connect your Roku TV or Xbox in Devices to control over Wi-Fi</string>
+    <string name="hub_quick_controls">Quick Controls</string>
+    <string name="hub_tap_to_wake">Tap anywhere to return to controls</string>
+
+    <!-- Roku Remote -->
+    <string name="roku_remote_title">Roku TV Remote</string>
+    <string name="roku_inputs_title">TV Inputs</string>
+    <string name="roku_channels_title">Installed Channels</string>
+    <string name="roku_keyboard_title">Send Text to TV</string>
+    <string name="roku_keyboard_hint">Type search text…</string>
+    <string name="roku_send_text">Send</string>
+    <string name="roku_no_channels">Connect your Roku TV to load installed streaming apps</string>
+    <string name="roku_setup_prompt">Pair Roku TV</string>
+
+    <!-- Xbox Control -->
+    <string name="xbox_hub_title">Xbox Console</string>
+    <string name="xbox_wake_button">Power On</string>
+    <string name="xbox_off_button">Power Off</string>
+    <string name="xbox_power_switch_label">Xbox Power</string>
+    <string name="xbox_pad_title">Direct Xbox Controller</string>
+    <string name="xbox_pad_subtitle">Controls your Xbox directly over local Wi-Fi (UDP 5050)</string>
+    <string name="xbox_setup_tip_title">Xbox Direct Control Setup</string>
+    <string name="xbox_setup_tip_body">On Xbox: Settings → General → Power options → Sleep (for instant Power On). Settings → Devices &amp; connections → Remote features → Enable remote features and set connections to Allow from any device. Tap Test in Devices while Xbox is awake to auto-detect its Live Device ID.</string>
+
+    <!-- Widgets Board -->
+    <string name="widgets_title">App Widgets</string>
+    <string name="widgets_add">Add Widget</string>
+    <string name="widgets_empty_title">Add Live App Widgets</string>
+    <string name="widgets_empty_body">Pin live widgets from Spotify, Weather, Calendar, Smart Home, or any installed app right onto your tabletop display.</string>
+    <string name="widgets_picker_title">Choose an App Widget</string>
+    <string name="widgets_search_hint">Search apps or widgets…</string>
+    <string name="widgets_remove">Remove</string>
+
+    <!-- Devices & Discovery -->
+    <string name="devices_title">Living Room Devices</string>
+    <string name="devices_scan_wifi">Scan Local Wi-Fi</string>
+    <string name="devices_scanning">Scanning local Wi-Fi…</string>
+    <string name="devices_roku_section">Roku TV (ECP :8060)</string>
+    <string name="devices_xbox_section">Xbox Console (UDP :5050)</string>
+    <string name="devices_display_section">Smart Display Pod</string>
+    <string name="devices_save">Save</string>
+    <string name="devices_test">Test</string>
+    <string name="devices_ip_label">Local IP Address</string>
+    <string name="devices_name_label">Friendly Name</string>
+    <string name="devices_live_id_label">Xbox Live Device ID (16 chars)</string>
+    <string name="devices_mac_label">MAC Address (optional WoL)</string>
+    <string name="devices_xbox_hdmi_label">Xbox HDMI Input on Roku TV</string>
+    <string name="devices_room_label">Room Name</string>
+    <string name="devices_keep_screen_on">Keep screen awake while open</string>
+    <string name="devices_24h_clock">Use 24-hour clock</string>
+    <string name="devices_material_you">Material You dynamic theme</string>
+    <string name="devices_material_you_sub">Match colors automatically to your Android wallpaper</string>
+    <string name="devices_material_you_unsupported">Requires Android 12 or higher</string>
+    <string name="devices_display_dpi_title">Screen DPI &amp; Display Scale</string>
+    <string name="status_online">Online</string>
+    <string name="status_offline">Offline</string>
+    <string name="status_not_set">Not configured</string>
+
+    <!-- Phone Music Player -->
+    <string name="media_phone_music">Phone Music</string>
+    <string name="media_playing_now">Playing on Phone</string>
+    <string name="media_open_app">Open music app</string>
+    <string name="media_pin_widget">Widget</string>
+    <string name="media_apps_picker_title">Controlled Media Apps</string>
+    <string name="media_apps_picker_subtitle">Choose which music or 3rd-party player apps LivingPod controls</string>
+    <string name="media_apps_all_auto">All Media Apps (Auto)</string>
+    <string name="media_apps_all_auto_sub">Automatically listens to any active music player</string>
+    <string name="media_apps_none_found">No music player apps detected yet — tap refresh or open your music app</string>
+    <string name="media_apps_broadcast_tip">Tip: For live Spotify song titles, turn on "Device Broadcast Status" inside Spotify Settings.</string>
+    <string name="action_done">Done</string>
+
+    <!-- Settings & Liquid Glass Studio -->
+    <string name="nav_settings">Settings</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Theme, Liquid Glass optics, media apps &amp; display</string>
+    <string name="settings_theme_section">Theme &amp; Appearance</string>
+    <string name="theme_obsidian">Obsidian</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_liquid_glass">Liquid Glass</string>
+    <string name="liquid_glass_studio_title">iOS 27 Liquid Glass Studio</string>
+    <string name="liquid_glass_reset">Reset</string>
+    <string name="liquid_glass_depth">Glass Depth</string>
+    <string name="liquid_glass_refraction">Light Refraction</string>
+    <string name="liquid_glass_blur">Frosted Blur</string>
+    <string name="liquid_glass_specularity">Specular Sheen</string>
+    <string name="liquid_glass_tint">Color Tint Vibrancy</string>
+    <string name="liquid_glass_tint_wheel">Glass Tint Color Wheel</string>
+    <string name="settings_background_section">App Background &amp; Wallpaper</string>
+    <string name="settings_background_gallery">Choose from Gallery</string>
+    <string name="settings_background_blur">Backdrop Softness</string>
+    <string name="settings_media_section">Controlled Media Apps</string>
+    <string name="settings_choose_media_apps">Choose Music &amp; 3rd-Party Player Apps</string>
+
+    <!-- Control Center: Recent Notifications & Quick Settings -->
+    <string name="control_center_title">Control Center</string>
+    <string name="control_center_subtitle">Quick toggles, app shortcuts &amp; recent notifications</string>
+    <string name="control_center_quick_settings">Quick Settings</string>
+    <string name="control_center_app_toggles">Other App Toggles &amp; Shortcuts</string>
+    <string name="control_center_recent_notifications">Recent Notifications</string>
+    <string name="control_center_clear_all">Clear All</string>
+    <string name="control_center_open_system_history">Open Android Notification History</string>
+    <string name="control_center_open_system_history_sub">View all recent notifications from every app on this device</string>
+    <string name="control_center_empty_notifications">Recent device alerts, Xbox friends, media updates &amp; clip downloads appear here.</string>
+    <string name="qs_wifi">Wi-Fi</string>
+    <string name="qs_bluetooth">Bluetooth</string>
+    <string name="qs_flashlight">Flashlight</string>
+    <string name="qs_sound">Sound</string>
+    <string name="qs_awake">Dock Awake</string>
+    <string name="qs_dnd">Do Not Disturb</string>
+    <string name="qs_cast">Cast Screen</string>
+    <string name="qs_battery_saver">Battery Saver</string>
+    <string name="qs_brightness">Screen Brightness</string>
+
+    <!-- In-App Themed Voice Command Sheet -->
+    <string name="voice_sheet_title">LivingPod Voice</string>
+    <string name="voice_sheet_listening">Listening now…</string>
+    <string name="voice_sheet_ready">Tap mic or pick a quick command</string>
+    <string name="voice_sheet_hint">Speak a command or tap a chip below</string>
+    <string name="voice_sheet_mic_needed">Allow microphone access to speak commands, or tap a quick chip below</string>
+    <string name="voice_sheet_enable_mic">Enable Microphone</string>
+    <string name="cd_close_voice">Close voice commands</string>
+
+    <!-- Xbox Live Account, Friends & Clips -->
+    <string name="xbox_tab_remote">Remote</string>
+    <string name="xbox_tab_friends">Friends</string>
+    <string name="xbox_tab_clips">Clips</string>
+    <string name="xbox_live_link_title">Link Your Xbox Account</string>
+    <string name="xbox_live_link_body">Sign in with your Microsoft / Xbox account to watch your recorded Xbox game clips and see which friends are online right now.</string>
+    <string name="xbox_live_sign_in">Sign in with Xbox</string>
+    <string name="xbox_live_sign_out">Unlink</string>
+    <string name="xbox_live_signing_in">Sign in to Xbox Live</string>
+    <string name="xbox_friends_online_none">No friends online</string>
+    <string name="xbox_friends_empty">No friends found on this Xbox account yet</string>
+    <string name="xbox_clips_empty">No recorded Xbox game clips found on this account</string>
+    <string name="xbox_clip_download">Download</string>
+    <string name="xbox_clip_saved">Saved to Xbox Game Clips</string>
+    <string name="xbox_clip_folder_label">Folder: Movies/Xbox Game Clips</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_power">Power</string>
+    <string name="cd_volume_up">Volume up</string>
+    <string name="cd_volume_down">Volume down</string>
+    <string name="cd_volume_mute">Mute volume</string>
+    <string name="cd_dpad_up">Navigate up</string>
+    <string name="cd_dpad_down">Navigate down</string>
+    <string name="cd_dpad_left">Navigate left</string>
+    <string name="cd_dpad_right">Navigate right</string>
+    <string name="cd_dpad_ok">Select OK</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_home">Home</string>
+    <string name="cd_replay">Instant replay</string>
+    <string name="cd_options">Options</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_rewind">Rewind</string>
+    <string name="cd_fast_forward">Fast forward</string>
+    <string name="cd_voice_mic">Start voice command</string>
+    <string name="cd_ambient_clock">Enter ambient clock mode</string>
+    <string name="cd_refresh">Refresh device status</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_control_center">Open Notifications and Quick Settings</string>
+    <string name="cd_download_clip">Download Xbox clip</string>
+    <string name="cd_theme_toggle">Toggle Material You theme</string>
+    <string name="cd_battery">Phone battery level</string>
+    <string name="cd_media_previous">Previous track</string>
+    <string name="cd_media_play_pause">Play or pause phone music</string>
+    <string name="cd_media_next">Next track</string>
+    <string name="cd_phone_volume">Phone music volume</string>
+    <string name="cd_album_art">Album artwork</string>
+    <string name="cd_customize_layout">Customize page layout</string>
+
+    <!-- Layout Customizer, Homepage Widgets & Custom Quick Toggles -->
+    <string name="layout_customizer_title">Customize Layout</string>
+    <string name="layout_customizer_subtitle">Reorder cards, toggle visibility &amp; adjust landscape split</string>
+    <string name="layout_swap_landscape">Swap Left &amp; Right Panes in Landscape</string>
+    <string name="layout_stack_pager">Swipeable Stack When Tight</string>
+    <string name="layout_stack_pager_sub">Stack controls &amp; widgets into swipeable pages when room is limited</string>
+    <string name="layout_reset_default">Reset Default</string>
+    <string name="hub_widgets_title">Homepage Widgets</string>
+    <string name="hub_add_widget">Add Widget</string>
+    <string name="hub_swipe_hint">Swipe controls &amp; widgets</string>
+    <string name="qs_add_custom_toggle">Add Toggle</string>
+    <string name="qs_edit_toggles">Edit</string>
+    <string name="qs_custom_toggle_title">New Quick Toggle</string>
+    <string name="qs_custom_toggle_name_hint">Toggle Name (e.g. Movie Mute)</string>
+    <string name="qs_custom_toggle_save">Add to Quick Settings</string>
+</resources>
